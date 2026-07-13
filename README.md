@@ -1,4 +1,5 @@
 💳 LoanTap Credit Risk Analysis using Logistic Regression
+
 📖 Overview
 
 This repository contains an end-to-end Credit Risk Analysis project for LoanTap, an online lending platform that provides customized loan products to salaried professionals and businesses. The objective is to predict whether a borrower is likely to repay a personal loan, enabling LoanTap to make informed underwriting decisions and optimize repayment terms.
